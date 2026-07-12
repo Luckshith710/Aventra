@@ -1,0 +1,8 @@
+/* App-level resets — all styles handled by index.css + Tailwind */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
